@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://freeonlinewebtools.github.io/sitemap.xml
+Host: freeonlinewebtools.github.io
